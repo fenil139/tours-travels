@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Register - WanderWise</title>
+    <link rel="stylesheet" href="auth.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>WanderWise</h1>
+    <h2>Create Account</h2>
+
+    <form id="registerForm">
+
+        <input type="text" id="name"
+               placeholder="Full Name" required>
+
+        <input type="email" id="email"
+               placeholder="Email Address" required>
+
+        <input type="tel" id="phone"
+               placeholder="Phone Number" required>
+
+        <input type="password" id="password"
+               placeholder="Create Password"
+               minlength="6" required>
+
+        <input type="password" id="confirmPassword"
+               placeholder="Confirm Password"
+               minlength="6" required>
+
+        <button type="submit">Register</button>
+
+    </form>
+
+    <p id="registerMessage"></p>
+
+    <p>Already have an account?
+        <a href="login.html">Login Here</a>
+    </p>
+
+    <a href="index.html">Back to Home</a>
+</div>
+
+<script src="auth.js"></script>
+</body>
+</html>

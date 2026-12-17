@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WanderWise | Tours & Travel</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="#home">Wander<span>Wise</span></a>
+    <nav id="navMenu">
+      <a href="#home">Home</a>
+      <a href="#destinations">Destinations</a>
+      <a href="#about">About</a>
+      <a href="#booking">Book a Tour</a>
+      <a href="my-bookings.html">My Bookings</a>  
+      <a href="login.html">Login</a>
+      <a href="register.html">Register</a>
+      <a href="#" id="logoutBtn">Logout</a>
+  </nav>
+    <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation">☰</button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <p class="eyebrow">EXPLORE • DISCOVER • EXPERIENCE</p>
+        <h1>Find your next<br><span>great escape.</span></h1>
+        <p>Discover beautiful places, plan your trip, and make memories that last forever.</p>
+        <a class="btn" href="#destinations">Explore Packages</a>
+      </div>
+    </section>
+
+    <section class="section" id="destinations">
+      <div class="section-heading">
+        <p class="eyebrow">CHOOSE YOUR EXPERIENCE</p>
+        <h2>Popular destinations</h2>
+        <p>Handpicked trips for your next adventure.</p>
+      </div>
+      <div class="filters">
+        <input id="searchInput" type="search" placeholder="Search destinations..." aria-label="Search destinations">
+        <select id="categoryFilter" aria-label="Filter by category">
+          <option value="all">All types</option>
+          <option value="Beach">Beach</option>
+          <option value="Mountain">Mountain</option>
+          <option value="Heritage">Heritage</option>
+        </select>
+      </div>
+      <div class="destination-grid" id="destinationGrid"></div>
+    </section>
+
+    <section class="about section" id="about">
+      <div>
+        <p class="eyebrow">WHY WANDERWISE?</p>
+        <h2>Travel planning made simple.</h2>
+        <p>WanderWise helps you explore tour packages, compare trip details, and send a booking request in one place. Choose a destination and let your journey begin.</p>
+      </div>
+      <div class="features">
+        <div><strong>✦</strong><h3>Curated trips</h3><p>Popular destinations selected for every kind of traveller.</p></div>
+        <div><strong>✓</strong><h3>Easy booking</h3><p>Submit your details through a simple booking form.</p></div>
+        <div><strong>♡</strong><h3>Memorable moments</h3><p>Spend less time planning and more time exploring.</p></div>
+      </div>
+    </section>
+
+    <section class="booking-section section" id="booking">
+      <div class="section-heading">
+        <p class="eyebrow">START YOUR JOURNEY</p>
+        <h2>Book your tour</h2>
+        <p>Fill in the details below. This demo saves booking requests in your browser.</p>
+      </div>
+      <form id="bookingForm" class="booking-form">
+        <div class="form-row">
+          <label>Full name<input type="text" id="name" required placeholder="Enter your name"></label>
+          <label>Email address<input type="email" id="email" required placeholder="you@example.com"></label>
+        </div>
+        <div class="form-row">
+          <label>Choose destination<select id="destinationSelect" required><option value="">Select a destination</option></select></label>
+          <label>Travel date<input type="date" id="travelDate" required></label>
+        </div>
+        <div class="form-row">
+          <label>Number of travellers<input type="number" id="travellers" min="1" max="20" value="1" required></label>
+          <label>Phone number<input type="tel" id="phone" required pattern="[0-9+() -]{7,}" placeholder="Enter phone number"></label>
+        </div>
+        <label>Special requests<textarea id="message" rows="4" placeholder="Any preferences or questions?"></textarea></label>
+        <button class="btn" type="submit">Submit booking request</button>
+        <p id="formMessage" class="form-message" role="status"></p>
+      </form>
+      <div class="saved-bookings">
+        <h3>Your booking requests</h3>
+        <div id="bookingList"><p class="muted">No booking requests yet.</p></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <a class="logo" href="#home">Wander<span>Wise</span></a>
+    <p>© <span id="year"></span> WanderWise Tours & Travel. Student project demo.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
